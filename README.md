@@ -93,13 +93,14 @@ Centro Universitário UniGoiás. Professor Gabriel de Oliveira Silva.
 ## Documentação
 
 O relatório técnico do projeto está em
-[`docs/Projeto A2 - Boletim - Grupo - v1.0.docx`](./docs/), no formato de
-relatório acadêmico, com dezesseis seções: identificação, visão geral,
-objetivos, escopo, justificativa, riscos, custos, cronograma, equipe,
-aprovações, controle de versões, atas, levantamento de requisitos com doze
-casos de uso detalhados, projeto com modelo de dados e dicionário, algoritmos e
-fluxograma, desenvolvimento com trechos de código comentados, e testes com os
-trinta e quatro cenários unitários e os seis funcionais.
+[`docs/Projeto A2 - Boletim - Grupo - v1.0.docx`](./docs/), formatado conforme a
+ABNT, com capa, folha de rosto, resumo, abstract e sumário, seguidos de quinze
+seções: identificação, visão geral, objetivos, escopo, justificativa, riscos,
+custos, cronograma, equipe, aprovações, controle de versões, levantamento de
+requisitos com doze casos de uso detalhados, projeto com modelo de dados e
+dicionário, algoritmos e fluxograma, desenvolvimento com trechos de código
+comentados, e testes com os trinta e quatro cenários unitários e os seis
+funcionais.
 
 ## Estrutura do repositório
 
