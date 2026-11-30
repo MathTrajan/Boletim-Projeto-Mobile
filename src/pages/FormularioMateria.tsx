@@ -17,7 +17,7 @@ import { checkmarkCircleOutline } from 'ionicons/icons';
 import { useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
 
-import { CORES_MATERIA } from '../dados/catalogo';
+import { CORES_MATERIA, descreverCor } from '../dados/catalogo';
 import { useBoletim } from '../hooks/useBoletim';
 import type { DadosMateria, Materia } from '../tipos';
 import './FormularioMateria.css';
@@ -199,7 +199,7 @@ export function FormularioMateria(): JSX.Element {
                   type="button"
                   role="radio"
                   aria-checked={form.cor === cor}
-                  aria-label={`Cor ${cor}`}
+                  aria-label={descreverCor(cor)}
                   className={`formulario-materia__cor${form.cor === cor ? ' formulario-materia__cor--ativa' : ''}`}
                   style={{ '--amostra': cor } as React.CSSProperties}
                   onClick={() => alterar({ cor })}

@@ -27,7 +27,11 @@ import type { PreferenciaTema } from '../tipos';
 import { formatarNota, formatarPercentual } from '../utils/formato';
 import './Ajustes.css';
 
-const INTEGRANTES = ['Matheus Trajano', 'Marcos Vinícius Moreira da Silva', 'Diego de Jesus Modesto Silva'];
+const INTEGRANTES = [
+  'Matheus Trajano Ferreira Alves',
+  'Marcos Vinícius Moreira da Silva',
+  'Diego de Jesus Modesto Silva',
+];
 
 const LIMITE_NOME = 40;
 

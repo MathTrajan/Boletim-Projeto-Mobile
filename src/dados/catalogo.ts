@@ -2,16 +2,22 @@ import { documentTextOutline, easelOutline, schoolOutline } from 'ionicons/icons
 
 import type { Situacao, TipoCompromisso } from '../tipos';
 
-export const CORES_MATERIA = [
-  '#1D4ED8',
-  '#0891B2',
-  '#059669',
-  '#D97706',
-  '#DC2626',
-  '#7C3AED',
-  '#DB2777',
-  '#475569',
-];
+const NOMES_CORES: Record<string, string> = {
+  '#1D4ED8': 'Azul',
+  '#0891B2': 'Ciano',
+  '#059669': 'Verde',
+  '#D97706': 'Âmbar',
+  '#DC2626': 'Vermelho',
+  '#7C3AED': 'Violeta',
+  '#DB2777': 'Rosa',
+  '#475569': 'Cinza',
+};
+
+export const CORES_MATERIA = Object.keys(NOMES_CORES);
+
+export function descreverCor(cor: string): string {
+  return NOMES_CORES[cor] ?? 'Cor personalizada';
+}
 
 interface DescricaoTipo {
   nome: string;

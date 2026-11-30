@@ -181,6 +181,7 @@ export function Agenda(): JSX.Element {
                     placeholder="Escolha"
                     value={materiaId}
                     className={erros.materia ? 'ion-invalid ion-touched' : ''}
+                    errorText={erros.materia}
                     onIonChange={(e) => setMateriaId(e.detail.value as string)}
                   >
                     {materiasOrdenadas.map((materia) => (
