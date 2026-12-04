@@ -2,6 +2,26 @@
 
 # 🎓 Boletim — Acompanhamento Acadêmico
 
+### Trabalho em grupo · Desenvolvimento para Dispositivos Móveis
+
+**Centro Universitário UniGoiás · Professor Gabriel de Oliveira Silva**
+
+## 👥 Integrantes do grupo
+
+| Integrantes |
+|:---:|
+| **Matheus Trajano** |
+| **Marcos Vinícius Moreira da Silva** |
+| **Diego de Jesus Modesto Silva** |
+
+Os três integrantes acima são os autores de todo este trabalho: o aplicativo
+**Boletim** e o relatório técnico em formato ABNT na pasta [`docs/`](./docs/).
+
+A mesma relação está em [`INTEGRANTES.md`](./INTEGRANTES.md), na raiz do
+repositório, e na seção *Equipe* do relatório.
+
+---
+
 Aplicativo híbrido para o aluno acompanhar o próprio semestre: notas por avaliação com peso, controle de faltas com o limite da instituição, a nota que ainda precisa tirar para passar e a agenda de provas e trabalhos. Funciona sem internet, com os dados guardados no próprio aparelho.
 
 ![Status](https://img.shields.io/badge/status-concluído-2EA043?style=flat-square)
@@ -58,9 +78,10 @@ funções puras, separadas dos componentes, e por isso são testados sem renderi
 tela.
 
 Projeto em grupo da disciplina **Desenvolvimento para Dispositivos Móveis**, no
-Centro Universitário UniGoiás. Professor Gabriel de Oliveira Silva.
-
-**Integrantes:** Matheus Trajano · Marcos Vinícius Moreira da Silva · Diego de Jesus Modesto Silva
+Centro Universitário UniGoiás, sob orientação do Professor Gabriel de Oliveira
+Silva. Os integrantes do grupo estão no topo deste arquivo e em
+[`INTEGRANTES.md`](./INTEGRANTES.md): **Matheus Trajano**, **Marcos Vinícius
+Moreira da Silva** e **Diego de Jesus Modesto Silva**.
 
 ## Funcionalidades
 
